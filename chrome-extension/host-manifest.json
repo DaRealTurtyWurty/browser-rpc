@@ -1,0 +1,9 @@
+{
+  "name": "dev.turtywurty.browser_rpc",
+  "description": "Browser RPC Native Host",
+  "path": "E:\\Programming\\Go\\browser-rpc\\browser-rpc.exe",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://mifoibmfnhilgfolppmfojcbbckcphpi/"
+  ]
+}

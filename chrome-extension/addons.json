@@ -1,0 +1,38 @@
+[
+  {
+    "id": "youtube",
+    "label": "YouTube",
+    "clientId": "1500572894747693327",
+    "hosts": ["youtube.com"],
+    "contentScript": "content/youtube.js",
+    "fallbackActivity": {
+      "details": "{title}",
+      "state": "YouTube",
+      "largeImageKey": "youtube",
+      "largeImageText": "{title}",
+      "smallImageKey": "pause",
+      "smallImageText": "Paused",
+      "media": {
+        "channel": "",
+        "thumbnail": "",
+        "currentTime": 0,
+        "duration": 0,
+        "startTimestamp": 0,
+        "endTimestamp": 0,
+        "paused": true
+      }
+    }
+  },
+  {
+    "id": "github",
+    "label": "GitHub",
+    "clientId": "1500572894747693327",
+    "hosts": ["github.com"],
+    "fallbackActivity": {
+      "details": "Browsing GitHub",
+      "state": "{title}",
+      "largeImageKey": "github",
+      "largeImageText": "{title}"
+    }
+  }
+]

@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Browser RPC</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 12px;
+        width: 320px;
+        background: #111827;
+        color: #f9fafb;
+      }
+
+      h1 {
+        font-size: 16px;
+        margin: 0 0 12px;
+      }
+
+      .section {
+        background: #1f2937;
+        border: 1px solid #374151;
+        border-radius: 10px;
+        padding: 10px;
+        margin-bottom: 10px;
+      }
+
+      .section-title {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: #9ca3af;
+        margin-bottom: 8px;
+      }
+
+      label,
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        margin: 8px 0;
+      }
+
+      select {
+        background: #111827;
+        color: #f9fafb;
+        border: 1px solid #4b5563;
+        border-radius: 6px;
+        padding: 4px 8px;
+      }
+
+      .meta {
+        font-size: 12px;
+        color: #d1d5db;
+        line-height: 1.4;
+      }
+
+      .value {
+        color: #f9fafb;
+        word-break: break-word;
+      }
+
+      .muted {
+        color: #9ca3af;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Browser RPC</h1>
+
+    <div class="section">
+      <div class="section-title">Addons</div>
+      <div id="addons"></div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Current Tab</div>
+      <div class="meta"><span class="muted">Site:</span> <span id="currentSite" class="value">Loading...</span></div>
+      <div class="meta"><span class="muted">Title:</span> <span id="currentTitle" class="value">Loading...</span></div>
+      <div class="meta"><span class="muted">State:</span> <span id="currentState" class="value">Loading...</span></div>
+      <div class="meta"><span class="muted">Time:</span> <span id="currentTime" class="value">Loading...</span></div>
+    </div>
+
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
