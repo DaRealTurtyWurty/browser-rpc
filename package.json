@@ -1,0 +1,5 @@
+{
+  "scripts": {
+    "install:brave": "node scripts/install-brave.mjs"
+  }
+}

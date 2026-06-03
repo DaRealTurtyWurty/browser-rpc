@@ -1,5 +1,6 @@
 {
   "manifest_version": 3,
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2WfV9A9Q35AKi+8lYknezOjEkhYSPRZ3yCty6oPdP7NbK9QrBbiHRxV20U2hcbAcQCL7Mv6G1e9DE5hD4G0JlYISbHhhaQHlK4EspIjPMYNTg5GGh2M6pMv95u/+paFjXQSWC5T8WS5WQxNODzKkvzzoKwx4dU2uOlEwPJ0mF9T1pXOulLpw86Hd2VBlvejBC9PZ/1FezoP2zXbpJvDqfBQ1pFuFvCDy08e36pv+UvmPjHI8P9N+9MYlr3dLOYiekI10GT/9QYXASF0tCSwCaYjFx7gyOhqaePBLUJ9TJg7wREP5WxFXZcKycxdvP3DiR8aKJAnWaQfooflKfcU+6QIDAQAB",
   "name": "Browser RPC",
   "version": "0.1.0",
   "permissions": ["tabs","activeTab","nativeMessaging", "storage", "scripting"],
